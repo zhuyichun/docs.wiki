@@ -5,7 +5,7 @@
 
  
 
-# The encoding to be used if none is provided (default ISO-8859-1)  
+#The encoding to be used if none is provided (default ISO-8859-1)  
 #sampleresult.default.encoding=ISO-8859-1  
 
 例子：某请求响应数据编码为UTF-8，通过“查看结果树”看到响应数据为乱码；
